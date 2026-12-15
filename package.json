@@ -1,0 +1,17 @@
+{
+  "name": "layar-lapangan",
+  "version": "1.0.0",
+  "description": "Katalog film (TMDB) dan klub sepak bola (TheSportsDB) dengan Bootstrap 5 - tugas akhir pemrograman web",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.3"
+  }
+}

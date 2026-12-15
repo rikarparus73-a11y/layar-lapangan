@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Layar & Lapangan – Sepak Bola</title>
+</head>
+<body>
+  <div id="navbar"></div>
+  <main class="container py-4">
+    <h1 id="heading" class="h2 mb-3">Premier League (Inggris)</h1>
+    <div class="row g-3 mb-3">
+      <div class="col-md-8">
+        <label for="search" class="form-label">Cari klub</label>
+        <input id="search" class="form-control" type="search" placeholder="Contoh: Arsenal, Barcelona, Juventus" autocomplete="off" />
+      </div>
+      <div class="col-md-4">
+        <label for="league" class="form-label">Liga</label>
+        <select id="league" class="form-select">
+          <option value="English Premier League">Premier League (Inggris)</option>
+          <option value="Spanish La Liga">La Liga (Spanyol)</option>
+          <option value="Italian Serie A">Serie A (Italia)</option>
+          <option value="German Bundesliga">Bundesliga (Jerman)</option>
+          <option value="French Ligue 1">Ligue 1 (Prancis)</option>
+        </select>
+      </div>
+    </div>
+    <div id="status" class="text-secondary mb-3" role="status"></div>
+    <div id="grid" class="row row-cols-2 row-cols-sm-3 row-cols-md-4 g-3"></div>
+  </main>
+  <footer class="container text-center text-secondary small py-4 border-top">
+    Film: data dari TMDB (tidak didukung atau disertifikasi oleh TMDB). Sepak bola: data dari TheSportsDB.
+  </footer>
+  <script type="module" src="/js/clubs.js"></script>
+</body>
+</html>
